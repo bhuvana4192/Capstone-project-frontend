@@ -1,10 +1,13 @@
 
 body {
   margin: 0;
+    background: linear-gradient(rgba(255,255,255,0.6), rgba(255,255,255,0.6)),
+        url('https://adflex.io/wp-content/uploads/2023/04/using-color-to-appeal-to-foodies.webp') no-repeat center center fixed;
   padding: 0;
   font-family: Arial, sans-serif;
-  background-color:white;
-  color: black;
+  background-color:orangered;
+  color:orange;
+ 
 }
 
 
@@ -16,7 +19,7 @@ h1, h2, p {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  background-color: rgba(255, 80, 168, 0.5);
+  background-color:palevioletred;
   padding: 1rem 2rem;
   color: white;
 }
@@ -54,8 +57,8 @@ h1, h2, p {
 .hero {
   text-align: center;
   padding: 5rem 2rem;
-  background:  rgb(0, 204, 255);
-  color: white;
+  background: white;
+  color: black;
 }
 .hero h1 {
   font-size: 2rem;
@@ -68,7 +71,7 @@ h1, h2, p {
 
 .btn {
   background-color: white;
-  color: rgb(255, 80, 83);
+  color: rgb(109, 80, 255);
   padding: 0.7rem 1.3rem;
   border-radius: 20px;
   text-decoration: none;
@@ -78,10 +81,6 @@ h1, h2, p {
   transition: 0.3s;
 }
 
-.btn:hover {
-  background-color: #ff4343;
-  color: white;
-}
 
 .section {
   max-width: 900px;
@@ -94,7 +93,7 @@ h1, h2, p {
 }
 
 .section h2 {
-  color: rgb(255, 80, 98);
+  color:darkred;
   margin-bottom: 1rem;
 }
 
@@ -107,6 +106,28 @@ footer {
   background-color: coral;
   text-align: center;
   padding: 1rem;
-  color: white;
+  color:black;
   font-size: 0.9rem;
+}
+.hero button {
+  background-color: #ff6600; /* Bright orange for attention */
+  color: white;
+  padding: 12px 25px;
+  font-size: 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: bold;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+}
+
+.hero button:hover {
+  background-color: #e55b00; /* Slightly darker on hover */
+  transform: scale(1.05); /* Grows slightly */
+  box-shadow: 0 6px 10px rgba(0,0,0,0.3);
+}
+
+.hero button:active {
+  transform: scale(0.97); /* Pressed effect */
 }
